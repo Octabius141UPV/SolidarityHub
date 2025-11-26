@@ -1,0 +1,100 @@
+html {
+    --lumo-series-color-0: hsl(9, 97%, 86%);
+    --lumo-series-color-1: hsl(9, 88%, 90%);
+    --lumo-series-color-2: hsl(8, 74%, 92%);
+    --lumo-series-color-3: hsl(9, 48%, 95%);
+    --lumo-series-color-4: hsl(60, 8%, 90%);
+    --lumo-series-color-5: hsl(144, 15%, 87%);
+    --lumo-series-color-6: hsl(32, 31%, 89%);
+    --lumo-series-color-7: hsl(19, 100%, 93%);
+    --lumo-series-color-8: hsl(25, 100%, 86%);
+    --lumo-series-color-9: hsl(28, 98%, 80%);
+
+    --lumo-series-color-10: hsl(0, 79%, 72%);
+    --lumo-series-color-11: hsl(11, 87%, 79%);
+
+    --lumo-series-color-12: hsl(28, 100%, 86%);
+
+    --lumo-lines-color: hsl(210, 11%, 40%);
+}
+
+:host(.pie-chart) .highcharts-color-0 {
+    fill: var(--lumo-series-color-0);
+    stroke: var(--lumo-series-color-0);
+}
+
+:host(.pie-chart) .highcharts-color-1 {
+    fill: var(--lumo-series-color-1);
+    stroke: var(--lumo-series-color-1);
+}
+
+:host(.pie-chart) .highcharts-color-2 {
+    fill: var(--lumo-series-color-2);
+    stroke: var(--lumo-series-color-2);
+}
+
+:host(.pie-chart) .highcharts-color-3 {
+    fill: var(--lumo-series-color-3);
+    stroke: var(--lumo-series-color-3);
+}
+
+:host(.pie-chart) .highcharts-color-4 {
+    fill: var(--lumo-series-color-4);
+    stroke: var(--lumo-series-color-4);
+}
+
+:host(.pie-chart) .highcharts-color-5 {
+    fill: var(--lumo-series-color-5);
+    stroke: var(--lumo-series-color-5);
+}
+
+:host(.pie-chart) .highcharts-color-6 {
+    fill: var(--lumo-series-color-6);
+    stroke: var(--lumo-series-color-6);
+}
+
+:host(.pie-chart) .highcharts-color-7 {
+    fill: var(--lumo-series-color-7);
+    stroke: var(--lumo-series-color-7);
+}
+
+:host(.pie-chart) .highcharts-color-8 {
+    fill: var(--lumo-series-color-8);
+    stroke: var(--lumo-series-color-8);
+}
+
+:host(.pie-chart) .highcharts-color-9 {
+    fill: var(--lumo-series-color-9);
+    stroke: var(--lumo-series-color-9);
+}
+
+:host(.pie-chart) .highcharts-data-label-connector {
+    fill: none;
+    stroke: var(--lumo-lines-color);
+    stroke-width: 1px;
+}
+
+
+:host(.column-chart) .highcharts-color-0 {
+    fill: var(--lumo-series-color-10);
+    stroke: var(--lumo-series-color-10);
+}
+
+:host(.column-chart) .highcharts-color-1 {
+    fill: var(--lumo-series-color-11);
+    stroke: var(--lumo-series-color-11);
+}
+
+
+:host(.bar-chart) .highcharts-color-0 {
+    fill: var(--lumo-series-color-12);
+    stroke: var(--lumo-series-color-12);
+}
+
+:host(.bar-chart) .highcharts-color-1 {
+    fill: var(--lumo-series-color-11);
+    stroke: var(--lumo-series-color-11);
+}
+
+
+

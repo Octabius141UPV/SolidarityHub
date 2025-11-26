@@ -1,0 +1,117 @@
+@import "fontawesome.css";
+@import "chart-styles.css";
+
+:root, :host {
+    --fa-style-family-classic: 'fa';
+    --fa-font-solid: normal 900 1em/1 'fa';
+}
+
+@font-face {
+    font-family: 'fa';
+    font-style: normal;
+    font-weight: 900;
+    font-display: block;
+    src: url("./fa-solid-900.woff2") format("woff2"); }
+
+.fas,
+.fa-solid {
+    font-weight: 900; }
+
+html {
+    --lumo-primary-color: hsl(1, 49%, 48%);
+    --lumo-primary-contrast-color: #fff;
+    --lumo-primary-10pct: hsla(1, 49%, 48%, 0.1);
+    --lumo-primary-50pct: hsla(1, 49%, 48%, 0.5);
+    --lumo-primary-text-color: hsl(1, 49%, 38%);
+    --lumo-header-text-color: hsl(214, 35%, 15%);
+    --lumo-body-text-color: hsla(214, 40%, 16%, 0.94);
+    --lumo-contrast-30pct: hsla(214, 50%, 22%, 0.26);
+    --lumo-disabled-text-color: --lumo-contrast-30pct;
+    --layout-white-color: rgba(255, 255, 255, 1);
+    --layout-white-90pct: rgba(255, 255, 255, 0.9);
+    --layout-white-60pct: rgba(255, 255, 255, 0.6);
+    --layout-white-50pct: rgba(255, 255, 255, 0.5);
+    --layout-white-30pct: rgba(255, 255, 255, 0.3);
+    --layout-white-10pct: rgba(255, 255, 255, 0.1);
+}
+
+vaadin-app-layout::part(drawer) {
+    width: 13rem;
+    background-color: var(--lumo-primary-color);
+}
+
+/*200px*/
+
+vaadin-side-nav-item {
+
+    color: var(--layout-white-90pct);
+    > vaadin-icon {
+        color: var(--layout-white-90pct);
+    }
+
+}
+
+vaadin-side-nav-item:hover {
+    color: var(--layout-white-30pct);
+
+    > vaadin-icon {
+        color: var(--layout-white-30pct);
+    }
+}
+
+vaadin-side-nav-item:hover::part(link){
+    color: var(--layout-white-30pct);
+}
+
+vaadin-side-nav-item[current] > vaadin-icon {
+    color: hsl(1, 49%, 30%);
+}
+
+vaadin-side-nav-item[current]::part(content){
+    color: hsl(1, 49%, 30%);
+    background-color:var(--layout-white-30pct);
+}
+
+vaadin-side-nav-item[current]:hover::part(content){
+    background-color:var(--layout-white-10pct);
+}
+
+vaadin-side-nav-item[current]:hover::part(link) {
+    color: var(--layout-white-60pct);
+}
+
+vaadin-side-nav-item[current]:hover > vaadin-icon {
+    color: var(--layout-white-60pct);
+}
+
+vaadin-side-nav-item[disabled] {
+        color: var(--layout-white-30pct);
+
+        > vaadin-icon {
+            color: var(--layout-white-30pct);
+        }
+}
+
+vaadin-side-nav > [slot="label"]{
+    color: var(--layout-white-color);
+}
+
+.leaflet-control-attribution.leaflet-control {
+    display: none;
+}
+
+vaadin-date-picker::part(toggle-button) {
+    display: none;
+}
+
+vaadin-grid::part(header-cell){
+    height: 75px;
+}
+
+vaadin-details-summary{
+    padding: 0px;
+}
+
+vaadin-grid::part(last-row){
+    border-bottom: 1px solid hsla(214, 57%, 24%, 0.1);
+}
